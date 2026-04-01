@@ -1,0 +1,16 @@
+C:\Grachev_C#\individ_6\bin\Debug\net5.0\individ_6.exe
+C:\Grachev_C#\individ_6\bin\Debug\net5.0\individ_6.deps.json
+C:\Grachev_C#\individ_6\bin\Debug\net5.0\individ_6.runtimeconfig.json
+C:\Grachev_C#\individ_6\bin\Debug\net5.0\individ_6.runtimeconfig.dev.json
+C:\Grachev_C#\individ_6\bin\Debug\net5.0\individ_6.dll
+C:\Grachev_C#\individ_6\bin\Debug\net5.0\ref\individ_6.dll
+C:\Grachev_C#\individ_6\bin\Debug\net5.0\individ_6.pdb
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\individ_6.csproj.AssemblyReference.cache
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\individ_6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\individ_6.AssemblyInfoInputs.cache
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\individ_6.AssemblyInfo.cs
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\individ_6.csproj.CoreCompileInputs.cache
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\individ_6.dll
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\ref\individ_6.dll
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\individ_6.pdb
+C:\Grachev_C#\individ_6\obj\Debug\net5.0\individ_6.genruntimeconfig.cache
